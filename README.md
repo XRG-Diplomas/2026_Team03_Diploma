@@ -1,4 +1,4 @@
-# Monster Slayer /n Group 11c /n Team 03
+# Monster Slayer
 
 Members: 
 s33583 Saveli Khursan - Content Developer, Designer
